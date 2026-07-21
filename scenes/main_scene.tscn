@@ -6,3 +6,12 @@
 script = ExtResource("1_w2twt")
 
 [node name="MainCanvas" type="CanvasLayer" parent="." unique_id=698405991]
+
+[node name="RootContainer" type="VBoxContainer" parent="MainCanvas" unique_id=616120930]
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -20.0
+offset_right = 20.0
+offset_bottom = 40.0
+grow_horizontal = 2
