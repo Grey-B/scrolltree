@@ -1,5 +1,9 @@
 [gd_scene format=3 uid="uid://dv0v4hns0xrgd"]
 
+[ext_resource type="PackedScene" uid="uid://ci63ohdcs1sdl" path="res://scenes/branches/scroll_branch.tscn" id="1_w2twt"]
+
 [node name="MainScene" type="Node" unique_id=372758242]
 
 [node name="MainCanvas" type="CanvasLayer" parent="." unique_id=698405991]
+
+[node name="ScrollBranch" parent="MainCanvas" unique_id=950254477 instance=ExtResource("1_w2twt")]

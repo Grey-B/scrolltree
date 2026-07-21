@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://ci63ohdcs1sdl"]
+
+[ext_resource type="Script" uid="uid://cjyjd6dla05aj" path="res://scripts/scroll_branch.gd" id="1_axt14"]
+
+[node name="ScrollBranch" type="Control" unique_id=950254477]
+layout_mode = 3
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+grow_horizontal = 2
+script = ExtResource("1_axt14")
+
+[node name="LineEdit" type="LineEdit" parent="." unique_id=1105523069]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -125.0
+offset_right = 125.0
+offset_bottom = 31.0
+grow_horizontal = 2
+text = "We all meet in a tavern"
+placeholder_text = "We all meet in a tavern"
+alignment = 1
+expand_to_text_length = true
