@@ -18,7 +18,6 @@ anchor_right = 0.5
 offset_left = -125.0
 offset_right = 125.0
 offset_bottom = 31.0
-grow_horizontal = 2
 text = "We all meet in a tavern"
 placeholder_text = "We all meet in a tavern"
 alignment = 1
