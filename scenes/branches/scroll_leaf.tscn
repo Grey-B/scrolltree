@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://ci63ohdcs1sdl"]
 
-[ext_resource type="Script" uid="uid://cjyjd6dla05aj" path="res://scripts/scroll_branch.gd" id="1_axt14"]
+[ext_resource type="Script" uid="uid://cjyjd6dla05aj" path="res://scripts/scroll_leaf.gd" id="1_ydxi5"]
 
 [node name="ScrollBranch" type="CenterContainer" unique_id=1452115287]
 anchors_preset = 5
@@ -10,7 +10,7 @@ offset_left = -93.5
 offset_right = 93.5
 offset_bottom = 31.0
 grow_horizontal = 2
-script = ExtResource("1_axt14")
+script = ExtResource("1_ydxi5")
 
 [node name="LineEdit" type="LineEdit" parent="." unique_id=1105523069]
 layout_mode = 2

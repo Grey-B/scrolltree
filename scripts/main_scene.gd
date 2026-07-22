@@ -11,5 +11,5 @@ func _input(event: InputEvent) -> void:
 
 
 func create_branch() -> void:
-	var branch: ScrollBranch = preload("uid://ci63ohdcs1sdl").instantiate()
+	var branch: ScrollLeaf = preload("uid://ci63ohdcs1sdl").instantiate()
 	root_container.add_child(branch)
